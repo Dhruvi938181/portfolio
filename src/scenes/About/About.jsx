@@ -1,4 +1,4 @@
-import aboutPromoImg from '../../assets/about-promo.svg';
+import dhruviimg from '../../assets/dhruvi-img.jpg';
 import BaseLayout from '../../layouts/BaseLayout/BaseLayout';
 import s from './About.module.scss';
 import AboutTextCard from './AboutTextCard/AboutTextCard';
@@ -18,7 +18,7 @@ const About = () => {
           </div>
 
           <div className={s.aboutImg}>
-            <img src={aboutPromoImg} alt="about" />
+            <img src={dhruviimg} alt="about" />
           </div>
         </div>
 
