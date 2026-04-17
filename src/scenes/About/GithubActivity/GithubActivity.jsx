@@ -1,5 +1,5 @@
-import s from './GithubActivity.module.scss';
 import GitHubCalendar from 'react-github-calendar';
+import s from './GithubActivity.module.scss';
 
 const GithubActivity = () => {
   const colorTheme = {
@@ -14,7 +14,7 @@ const GithubActivity = () => {
   return (
     <div className={s.container}>
       <GitHubCalendar
-        username="vsnaichuk"
+        username="dhruvi"
         blockSize={15}
         blockMargin={5}
         theme={colorTheme}

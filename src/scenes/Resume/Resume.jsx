@@ -11,7 +11,7 @@ import 'react-pdf/dist/esm/Page/AnnotationLayer.css';
 pdfjs.GlobalWorkerOptions.workerSrc = `//cdnjs.cloudflare.com/ajax/libs/pdf.js/${pdfjs.version}/pdf.worker.js`;
 
 const resumeLink =
-  'https://drive.google.com/file/d/1GcOTOymc4FCa9oWaF74O54od5Gvl6mqA/view?usp=sharing';
+  'https://drive.google.com/file/d/1EvSmgX5fnrPKzvQJzsCJujpFckkFCzXs/view?usp=sharing';
 
 const Resume = () => {
   const pdfWrapper = useRef(null);
